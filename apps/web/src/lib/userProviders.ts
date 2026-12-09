@@ -69,10 +69,10 @@ export const useUserProviders = create<UserProvidersState>((set) => ({
 
 /**
  * 默认启用的内置 Provider。
- * 取 qwen（通义千问 / 百炼，adapter = openai-compatible），与服务端
+ * 取 mimo（小米 MiMo，adapter = openai-compatible），与服务端
  * OPENAI_COMPATIBLE_BASE_URL / OPENAI_COMPATIBLE_API_KEY 的示例配置对齐（见 .env.example）。
  */
-const DEFAULT_ACTIVE_PRESET = "qwen";
+const DEFAULT_ACTIVE_PRESET = "mimo";
 
 /** 单飞句柄：dev 下 React StrictMode 会把 effect 调用两次，必须只真正执行一次。 */
 let seeding: Promise<void> | null = null;

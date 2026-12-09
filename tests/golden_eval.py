@@ -5,7 +5,7 @@ import json, re, time, urllib.request, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 env = (ROOT / ".env.local").read_text(encoding="utf-8")
-KEY = re.search(r"API_KEY=(\S+)", env).group(1)
+KEY = re.search(r"MIMO_API_KEY=(\S+)", env).group(1)
 
 MODEL = {"provider": "openai-compatible", "modelId": "mimo-v2.6-flash",
          "baseURL": "https://api.xiaomimimo.com/v1", "apiKey": KEY}

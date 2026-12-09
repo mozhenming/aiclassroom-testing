@@ -95,6 +95,14 @@ export const PROVIDER_PRESETS: readonly ProviderPreset[] = [
     models: [{ id: "qwen-max", name: "Qwen Max", capabilities: ["chat"] }],
   },
   {
+    id: "mimo",
+    name: "小米 MiMo",
+    subtitle: "OpenAI 协议",
+    adapter: "openai-compatible",
+    defaultBaseUrl: "https://api.xiaomimimo.com/v1",
+    models: [{ id: "mimo-v2.6-flash", name: "MiMo v2.6 Flash", capabilities: ["chat"] }],
+  },
+  {
     id: "kimi",
     name: "Kimi",
     subtitle: "OpenAI 协议",
