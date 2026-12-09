@@ -1,0 +1,222 @@
+[
+ {
+  "i": 1,
+  "cat": "概念",
+  "topic": "AI测试基础入门",
+  "ok": true,
+  "dt": 29.8,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "1. **AI测试与传统测试差异**：命中（场景1明确提到\"AI系统与传统软件的区别\"，学习目标要求\"说出AI系统与传统软件在测试关注点上的至少2点差异\"）\n2. **常见缺陷类型"
+ },
+ {
+  "i": 2,
+  "cat": "概念",
+  "topic": "RAG检索增强生成入门",
+  "ok": true,
+  "dt": 11.5,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "1. 检索与生成两阶段：命中（场景2明确拆解\"召回检索→拼接提示词→生成回答\"的检索-生成链路）\n2. 向量化与知识库：命中（场景1提到知识库组件，场景2包含\"向量化入库\"步骤）\n3. 幻觉缓解：命中（场景1从幻"
+ },
+ {
+  "i": 3,
+  "cat": "概念",
+  "topic": "pytest快速上手",
+  "ok": true,
+  "dt": 22.6,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "1. **fixture机制**：大纲中两个场景均未涉及 fixture、`@pytest.fixture` 等内容。→ **未命中**\n\n2. **断言与参数化**：场景 1 覆盖了基础 `assert` 断言，场景 2 覆盖了 `@pytest.mark.parametrize` 参数化。→ *"
+ },
+ {
+  "i": 4,
+  "cat": "概念",
+  "topic": "大模型LLM工作原理",
+  "ok": true,
+  "dt": 11.7,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 5,
+  "cat": "步骤",
+  "topic": "如何设计一份测试用例",
+  "ok": true,
+  "dt": 25.7,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 6,
+  "cat": "步骤",
+  "topic": "Git分支协作流程",
+  "ok": true,
+  "dt": 23.6,
+  "struct": 4,
+  "judge": 3,
+  "total": 7,
+  "jnote": "分支模型：**命中**（场景1标题即\"分支模型与日常开发流\"，学习目标涵盖main、feature、release分支角色与命名规范）\n\n合并与冲突处理：**命中**（场景2明确涵盖merge/rebase整合分支，并处理真实合并冲突）\n\n代码评审：**命中**（场景2包含通过Pull Reques"
+ },
+ {
+  "i": 7,
+  "cat": "步骤",
+  "topic": "Python虚拟环境配置",
+  "ok": true,
+  "dt": 32.3,
+  "struct": 4,
+  "judge": 2,
+  "total": 6,
+  "jnote": "venv创建激活：命中\n\n依赖管理：命中\n\n换源加速：未命中\n\n得分:2"
+ },
+ {
+  "i": 8,
+  "cat": "步骤",
+  "topic": "REST API接口调试方法",
+  "ok": true,
+  "dt": 10.3,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 9,
+  "cat": "对比",
+  "topic": "REST与GraphQL对比",
+  "ok": true,
+  "dt": 28.7,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "查询灵活性：**命中**——大纲明确涵盖按需查询机制、over-fetching/under-fetching 问题"
+ },
+ {
+  "i": 10,
+  "cat": "对比",
+  "topic": "SQL与NoSQL数据库对比",
+  "ok": true,
+  "dt": 9.6,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "**知识点逐项判断：**\n\n1. **结构与一致性** → **命中**。大纲中明确涉及「表结构」「灵活Schema」「ACID事务」「一致性」等内容，覆盖结构与一致性知识点。\n\n2. **扩展方式"
+ },
+ {
+  "i": 11,
+  "cat": "对比",
+  "topic": "pytest与unittest对比",
+  "ok": true,
+  "dt": 53.0,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "语法与易用性：**命中**（场景一逐项对照断言机制、夹具、参数化、运行命令等语法与易用性"
+ },
+ {
+  "i": 12,
+  "cat": "对比",
+  "topic": "React与Vue框架对比",
+  "ok": true,
+  "dt": 16.5,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "1. **设计理念** → **命中**（"
+ },
+ {
+  "i": 13,
+  "cat": "开放",
+  "topic": "测试工程师的职业规划",
+  "ok": true,
+  "dt": 10.4,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 14,
+  "cat": "开放",
+  "topic": "高效学习新技能的方法",
+  "ok": true,
+  "dt": 11.0,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "1. **目标拆解** → 场景1「打好地基：拆解与刻意练习」明确要求\"将任意"
+ },
+ {
+  "i": 15,
+  "cat": "开放",
+  "topic": "远程团队协作的最佳实践",
+  "ok": true,
+  "dt": 11.0,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 16,
+  "cat": "开放",
+  "topic": "时间管理与优先级",
+  "ok": true,
+  "dt": 7.8,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "四象限法则：**命中**（场景1明确提到\"四象限法则\"，学习目标要求\"运用重要-紧急四象限\"）\n\n批量处理：**未命中**（大纲中"
+ },
+ {
+  "i": 17,
+  "cat": "边界",
+  "topic": "A",
+  "ok": true,
+  "dt": 12.8,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 18,
+  "cat": "边界",
+  "topic": "如何在3天内学会量子计算并发表论文然后拿到诺贝尔奖顺便环游世界",
+  "ok": true,
+  "dt": 26.8,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": ""
+ },
+ {
+  "i": 19,
+  "cat": "边界",
+  "topic": "！！！？？？###",
+  "ok": true,
+  "dt": 34.7,
+  "struct": 4,
+  "judge": 0,
+  "total": 4,
+  "jnote": "不崩溃：未命中\n兜底提示或合理处理：未命中\n不生成垃圾内容：未命中\n\n（该大纲主题为「！？#」标点符号用法，属写作/排版类课程，与三项知识点——系统健壮性、兜底处理、内容质量控制——无任何关联。）\n\n得分:0"
+ },
+ {
+  "i": 20,
+  "cat": "边界",
+  "topic": "Introduction to Software Testing",
+  "ok": true,
+  "dt": 24.0,
+  "struct": 4,
+  "judge": -1,
+  "total": 3,
+  "jnote": "- **英文主题识别**：大纲全部为中文，未涉及英文主题识别相关内容。→ **未命中**\n- **结构完整**：包含 title、description、scenes（含 title、summary、learningGoals）、estimatedDurationMin、difficulty，结构要"
+ }
+]
